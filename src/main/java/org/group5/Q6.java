@@ -174,5 +174,6 @@ public class Q6 {
                         " (" + getDayName(dayOfWeek(d, month, year)) + ")");
             }
         }
+        in.close();
     }
 }

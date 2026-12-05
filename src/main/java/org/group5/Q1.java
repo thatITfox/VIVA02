@@ -203,10 +203,13 @@ public class Q1 {
         in.nextLine();
         if (rails < 1) {
             System.out.println("Invalid number of rails.");
+            in.close();
             return;
+           
         }
         if (!isValidKeyword(key)) {
             System.out.println("Invalid keyword.");
+            in.close();
             return;
         }
         switch (mode) {
@@ -222,6 +225,6 @@ public class Q1 {
                 System.out.println("Invalid mode");
             }
         }
-
+in.close();
     }
 }

@@ -104,6 +104,6 @@ public class Q3 {
 
         int largest_island_index = getLargest(islands, total_islands);
         System.out.printf("Largest island: %s (%d cells)", (char)('A' + largest_island_index), islands[largest_island_index]);
-
+scanner.close();
     }
 }
