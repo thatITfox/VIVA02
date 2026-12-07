@@ -1,4 +1,5 @@
-package.org.group5
+package org.group5;
+
 import java.util.Scanner;
 
 public class Q2 {
