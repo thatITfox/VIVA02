@@ -94,6 +94,11 @@ public class Q3 {
 
         int total_islands = countIslands(map, rows, columns);
 
+        if (total_islands == 0) {
+            System.out.println("No islands found.");
+            return;
+        }
+
         System.out.println("Labeled map:");
         displayMap(map, rows, columns);
 
