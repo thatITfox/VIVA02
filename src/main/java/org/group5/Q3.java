@@ -96,7 +96,9 @@ public class Q3 {
 
         if (total_islands == 0) {
             System.out.println("No islands found.");
+            scanner.close();
             return;
+           
         }
 
         System.out.println("Labeled map:");

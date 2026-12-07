@@ -1,3 +1,4 @@
+package org.group5;
 import java.util.Scanner;
 
 public class Q4 {
@@ -12,6 +13,7 @@ public class Q4 {
         // stop if the number is not allowed
         if (count < 1 || count > 30) {
             System.out.println("Number of salespersons must be between 1 and 30.");
+            scanner.close();
             return; // stops the method, sends nothing back
         }
 
@@ -67,7 +69,7 @@ public class Q4 {
         System.out.println("--- Sales Chart (# = RM2000) ---");
         displayBarChart(names, sales, count);
 
-
+scanner.close();
     }
     public static double getTotal(double[] sales, int count) {
         double total = 0;
