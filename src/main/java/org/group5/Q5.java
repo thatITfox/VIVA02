@@ -220,7 +220,7 @@ public class Q5 {
                 case "EXIT" -> {
                     System.out.printf("Total revenue: RM%.2f%n", total_revenue);
                     System.out.println("Goodbye.");
-
+scanner.close();
                     return;
                 }
                 default -> {
@@ -228,5 +228,6 @@ public class Q5 {
                 }
             }
         }
-    }
+
+   }
 }
